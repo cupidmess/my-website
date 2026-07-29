@@ -1,49 +1,68 @@
 import { useState, useEffect, useRef } from "react";
 import { cn } from "@/lib/utils";
 import gsap from "gsap";
-import { 
-  SiHtml5, 
-  SiCss3, 
-  SiJavascript, 
-  SiReact, 
-  SiBootstrap, 
+import {
+  SiPython,
+  SiTypescript,
+  SiNodedotjs,
+  SiExpress,
+  SiDjango,
+  SiFastapi,
+  SiApachekafka,
+  SiDocker,
+  SiMysql,
+  SiPostgresql,
+  SiMongodb,
+  SiRedis,
+  SiNextdotjs,
+  SiReact,
+  SiRedux,
   SiTailwindcss,
   SiGit,
   SiGithub,
-  SiFigma,
-  SiPostman,
+  SiVite,
   SiVercel,
   SiNetlify,
   SiMui,
-  SiRedux,
-  SiVite,
-  
+  SiBootstrap,
+  SiPostman,
 } from "react-icons/si";
-import { IoMdCodeWorking } from "react-icons/io";
 
+import { IoMdCodeWorking } from "react-icons/io";
 const skills = [
   // Core Frontend
-  { name: "HTML", icon: SiHtml5, category: "core" },
-  { name: "CSS", icon: SiCss3, category: "core" },
-  { name: "JavaScript", icon: SiJavascript, category: "core" },
+  { name: "TypeScript", icon: SiTypescript, category: "core" },
   { name: "React", icon: SiReact, category: "core" },
+  { name: "NextJS", icon: SiNextdotjs, category: "core" },
   { name: "Redux Toolkit", icon: SiRedux, category: "core" },
   { name: "Tailwind CSS", icon: SiTailwindcss, category: "core" },
   { name: "GSAP", icon: IoMdCodeWorking, category: "core" },
+  { name: "ReactNative", icon: SiReact, category: "core" },
+
+  // Core Backend
+  { name: "Python", icon: SiPython, category: "core" },
+  { name: "Node.js", icon: SiNodedotjs, category: "core" },
+  { name: "Express.js", icon: SiExpress, category: "core" },
+  { name: "FastAPI", icon: SiFastapi, category: "core" },
+  { name: "PostgreSQL", icon: SiPostgresql, category: "core" },
+  { name: "MongoDB", icon: SiMongodb, category: "core" },
+  { name: "Redis", icon: SiRedis, category: "core" },
 
   // Engineering & Workflow
   { name: "Git", icon: SiGit, category: "tools" },
   { name: "GitHub", icon: SiGithub, category: "tools" },
+  { name: "Docker", icon: SiDocker, category: "tools" },
+  { name: "Kafka", icon: SiApachekafka, category: "tools" },
   { name: "Vite", icon: SiVite, category: "tools" },
   { name: "Vercel", icon: SiVercel, category: "tools" },
   { name: "Netlify", icon: SiNetlify, category: "tools" },
 
   // Familiar / Worked With
-  { name: "React Native", icon: SiReact, category: "familiar" },
+  { name: "Django", icon: SiDjango, category: "core" },
+  { name: "MySQL", icon: SiMysql, category: "familiar" },
   { name: "Material UI", icon: SiMui, category: "familiar" },
   { name: "Bootstrap", icon: SiBootstrap, category: "familiar" },
-  { name: "Postman", icon: SiPostman, category: "familiar" },
-  { name: "Figma", icon: SiFigma, category: "familiar" },
+  { name: "Postman", icon: SiPostman, category: "familiar" }
 
 ];
 

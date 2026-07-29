@@ -12,7 +12,7 @@ export const Footer = () => {
       </a>
       <div className="text-center p-5">
         <p className="text-sm text-muted-foreground text-gray-500">
-          &copy; {new Date().getFullYear()} Shreya Saraswat. All rights reserved.
+          &copy; {new Date().getFullYear()} Shreya Bhoir. All rights reserved.
         </p>
       </div>
     </footer>

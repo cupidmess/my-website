@@ -8,33 +8,58 @@ import project3 from "../assets/project3.webp";
 const projects = [
   {
     id: 1,
-    title: "Admin Dashboard",
-    description: "An employee management system with authentication, advanced filtering, search optimization, and print-ready reporting.",
-    image: project1,
-    tags: ["React", "javaScript", "TailwindCSS"],
-    demoUrl: "https://employee-management-dashboard-snowy.vercel.app/",
-    githubUrl: "https://github.com/Shreya-ec/employee-management-dashboard",
+    title: "Consennse — Company Website",
+    description: "Built the marketing website for a Swiss Propertybase/Salesforce consultancy using Next.js, covering services, solutions, and multilingual (EN/DE) content with SEO optimization.",
+    image: project1, // screenshot of consennse.com
+    tags: ["Next.js", "React", "SEO"],
+    demoUrl: "https://www.consennse.com",
+    githubUrl: null, // client project — no public repo
   },
   {
     id: 2,
-    title: "React Chatflow",
-    description:
-      "A visual chatbot-flow editor for creating and editing chatbot flows.",
-    image: project2,
-    tags: ["React", "React Flow", "javaScript"],
-    demoUrl: "https://reactchatflo.netlify.app",
-    githubUrl: "https://github.com/Shreya-ec/react-flo",
+    title: "CRM XML Automation Pipeline",
+    description: "Built backend pipelines to parse, convert, and transform XML data for CRM ingestion, with scheduled cron jobs, FTP handling, and file validation — later extended with an LLM-powered validation layer.",
+    image: project2, // diagram or dashboard screenshot
+    tags: ["Python", "FastAPI", "XML", "Cron", "Plesk", "PHP"],
+    demoUrl: null, // internal/backend — no public UI to link
+    githubUrl: null, // client project — no public repo
   },
   {
     id: 3,
-    title: "E-commerce Platform",
-    description:
-      "A clean and responsive UI clone of the modern, animated, Awwward-winning website: TwoGoodCo.",
-    image: project3,
-    tags: ["React", "javaScript", "GSAP"],
-    demoUrl: "https://awarded-clone-twogood.netlify.app/",
-    githubUrl: "https://github.com/Shreya-ec/twogood.co_Clone",
+    title: "Stray Animal Adoption App",
+    description: "A Tinder-style mobile app for browsing and adopting stray animals, with a built-in flow to report strays or animals in distress.",
+    image: project3, // app screenshot
+    tags: ["React Native", "Mobile", "UI/UX"],
+    demoUrl: null,
+    githubUrl: null,
   },
+    
+  // { id: 4,
+  //   title: "Distributed Order Management System",
+  //   description: "Event-driven microservices for Order, Inventory, and Notification services with async Kafka communication, retry logic, and circuit breakers.",
+  //   image: project4,
+  //   tags: [ "Kafka", "Redis", "Docker", "MongoDB"],
+  //   demoUrl: "YOUR_DEMO_LINK",
+  //   githubUrl: "YOUR_GITHUB_LINK",
+  // },
+  // {
+  //   id: 5,
+  //   title: "LLM-Powered CRM Automation",
+  //   description: "Integrated an LLM API into an existing CRM pipeline to summarize records, flag inconsistent fields, and cut manual verification effort.",
+  //   image: project5,
+  //   tags: ["FastAPI", "React", "TypeScript", "OpenAI API"],
+  //   demoUrl: "YOUR_DEMO_LINK",
+  //   githubUrl: "YOUR_GITHUB_LINK",
+  // },
+  // {
+  //   id: 6,
+  //   title: "URL Shortener & Analytics Platform",
+  //   description: "High-performance URL shortener with Redis caching, click tracking, and analytics, dockerized for consistent deployment.",
+  //   image: project6,
+  //   tags: ["Redis", "PostgreSQL", "Docker"],
+  //   demoUrl: "YOUR_DEMO_LINK",
+  //   githubUrl: "YOUR_GITHUB_LINK",
+  // }
 ];
 
 export const ProjectsSection = () => {
@@ -204,7 +229,7 @@ export const ProjectsSection = () => {
             className="cosmic-button w-fit flex items-center mx-auto gap-2 group"
             target="_blank"
             rel="noopener noreferrer"
-            href="https://github.com/Shreya-ec"
+            href="https://github.com/cupidmess"
             onMouseEnter={(e) => {
               gsap.to(e.currentTarget, {
                 scale: 1.05,

@@ -1,28 +1,13 @@
 import { useEffect, useRef } from "react";
-import { Briefcase, Code, Smartphone, Sparkles, Download, Mail } from "lucide-react";
+import { Download, Mail } from "lucide-react";
 import gsap from "gsap";
+import { Server, Bot, Rocket, Code } from "lucide-react";
 
 const expertise = [
-  {
-    icon: Code,
-    title: "Web Development",
-    description: "Building responsive and performant web applications",
-  },
-  {
-    icon: Smartphone,
-    title: "Mobile Development",
-    description: "Creating cross-platform mobile experiences",
-  },
-  {
-    icon: Sparkles,
-    title: "Clean UI",
-    description: "Designing intuitive and beautiful interfaces",
-  },
-  {
-    icon: Briefcase,
-    title: "Project Management",
-    description: "Leading projects from concept to deployment",
-  },
+  { icon: Code, title: "Full-Stack Development", description: "Building scalable apps with React, Python, and Node.js" },
+  { icon: Server, title: "Backend & APIs", description: "Designing fault-tolerant REST APIs and microservices" },
+  { icon: Bot, title: "AI / LLM Integration", description: "Building LLM-powered automation into production pipelines" },
+  { icon: Rocket, title: "DevOps & Deployment", description: "Docker, CI/CD pipelines, and cloud deployments" },
 ];
 
 export const AboutSection = () => {
@@ -121,18 +106,18 @@ export const AboutSection = () => {
           {/* Left Content */}
           <div ref={contentRef} className="space-y-6">
             <div className="space-y-5">
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                With about <span className="text-primary font-semibold">2+ years</span> of experience in web development, I specialize
-                in creating responsive, accessible, and performant web
-                applications using modern technologies.
-              </p>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+  With <span className="text-primary font-semibold">2+ years</span> of experience, I build
+  scalable full-stack systems — from event-driven microservices to CRM automation
+  pipelines — using <span className="text-primary font-semibold">Python and React</span>.
+</p>
 
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                I'm passionate about creating elegant solutions to complex
-                problems. I mostly work with <span className="text-primary font-semibold">React</span>, but I'm always experimenting, 
-                learning, and pushing my creative and technical limits. Right now, 
-                I'm exploring fullstack development and building products that are as smart as they are beautiful.
-              </p>
+<p className="text-lg text-muted-foreground leading-relaxed">
+  I focus on backend architecture and fault-tolerant API design, and I've integrated
+  <span className="text-primary font-semibold"> LLM-based automation</span> into production
+  systems to improve engineering efficiency. On the frontend I mostly work with React,
+  and I'm always exploring ways to connect smart automation with clean, usable UI.
+</p>
             </div>
 
             <div className="flex flex-col justify-center sm:flex-row gap-4 pt-6">
@@ -161,7 +146,7 @@ export const AboutSection = () => {
 
               <a
                 ref={(el) => (buttonsRef.current[1] = el)}
-                href="/Shreya_Saraswat_Resume_2026.pdf"
+                href="/Shreya_Bhoir_Resume_2026.pdf"
                 download
                 className="px-6 py-3 rounded-full border border-primary text-primary hover:bg-primary/10 
                          transition-all duration-300 flex items-center justify-center gap-2 group"

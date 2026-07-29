@@ -101,14 +101,13 @@ export const HeroSection = () => {
             </span>
             <span className="text-gradient ml-2 opacity-0 animate-fade-in-delay-2 heading">
               {" "}
-              Saraswat
+              Bhoir
             </span>
           </h1>
-
           <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-          I build high-performance React applications with production-grade UI and <br/> thoughtful motion.
-          </p>
-          <em className="block my-2 text-lg md:text-xl text-gray-500 max-2-2xl mx-auto opacity-0 animate-fade-in-delay-4">- "Build it fast. Make it smart. Keep it beautiful."</em>
+  Full-stack developer building scalable Python & React systems — <br/> event-driven microservices, fault-tolerant APIs, and LLM-powered automation.
+</p>
+<em className="block my-2 text-lg md:text-xl text-gray-500 max-2-2xl mx-auto opacity-0 animate-fade-in-delay-4">- "Build it fast. Make it smart. Keep it beautiful."</em>
 
           <div className="pt-5 opacity-0 animate-fade-in-delay-5">
             <a href="#projects" className="cosmic-button">

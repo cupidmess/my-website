@@ -24,7 +24,7 @@ export const ContactSection = () => {
   const formTitleRef = useRef(null);
   const formFieldsRef = useRef([]);
   const submitButtonRef = useRef(null);
-  const [state, handleSubmit] = useForm("xbdawkpv");
+  const [state, handleSubmit] = useForm("meeynykl");
   const refreshForm = useRef(null);
 
   useEffect(() => {
@@ -175,7 +175,7 @@ export const ContactSection = () => {
                     });
                   }}
                 >
-                  <a href="mailto:ecshreyasaraswat@gmail.com" target="_blank" rel="noopener noreferrer">
+                  <a href="mailto:shreyasameerbhoir16@gmail.com" target="_blank" rel="noopener noreferrer">
                     <Mail className="group-hover:scale-110 transition-transform" />
                   </a>
                 </div>
@@ -197,7 +197,7 @@ export const ContactSection = () => {
                     });
                   }}
                 >
-                  <a href="https://www.linkedin.com/in/shreyasaraswat/" target="_blank" rel="noopener noreferrer">
+                  <a href="https://www.linkedin.com/in/shreya-bhoir-969251276/" target="_blank" rel="noopener noreferrer">
                     <Linkedin className="group-hover:scale-110 transition-transform" />
                   </a>
                 </div>
@@ -219,7 +219,7 @@ export const ContactSection = () => {
                     });
                   }}
                 >
-                  <a href="https://github.com/Shreya-ec" target="_blank" rel="noopener noreferrer">
+                  <a href="https://github.com/cupidmess" target="_blank" rel="noopener noreferrer">
                     <Github className="group-hover:scale-110 transition-transform" />
                   </a>
                 </div>
@@ -273,7 +273,7 @@ export const ContactSection = () => {
                 </div>
 
                 <p className="detail ml-4 whitespace-nowrap hidden text-muted-foreground text-lg">
-                  Gurugram, India
+                  Mumbai, India
                 </p>
               </div>
             </div>
